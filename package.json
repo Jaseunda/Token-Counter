@@ -1,0 +1,56 @@
+{
+  "name": "tc",
+  "version": "1.1.0",
+  "description": "A CLI tool to count tokens in files using OpenAI's tiktoken",
+  "main": "dist/index.js",
+  "bin": {
+    "tc": "./bin/tc.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build",
+    "test": "jest"
+  },
+  "keywords": [
+    "cli",
+    "token",
+    "counter",
+    "openai",
+    "tiktoken",
+    "gpt",
+    "ai",
+    "npx"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tc"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/tc/issues"
+  },
+  "homepage": "https://github.com/yourusername/tc#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.0.0",
+    "glob": "^10.3.10",
+    "tiktoken": "^1.0.10"
+  },
+  "devDependencies": {
+    "@types/glob": "^8.1.0",
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ]
+}
